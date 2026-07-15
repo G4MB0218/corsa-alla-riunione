@@ -1,0 +1,2266 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src 'unsafe-inline' blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Corsa alla Riunione — Campionato d'Ufficio</title>
+<style>:root{color-scheme:light dark;background:light-dark(rgb(255 255 255), rgb(24 24 24))}html,body{margin:0;min-height:100%}body{box-sizing:border-box;padding:clamp(.5rem,2vw,1.25rem);background:inherit}iframe{display:block;width:100%;max-width:1200px;height:calc(100vh - clamp(1rem,4vw,2.5rem));min-height:640px;margin:0 auto;border:0}</style>
+</head>
+<body>
+<iframe sandbox="allow-scripts allow-same-origin" referrerpolicy="no-referrer" title="Corsa alla Riunione — Campionato d'Ufficio" srcdoc="&lt;!doctype html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+&lt;meta charset=&quot;utf-8&quot;&gt;
+&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;meta name=&quot;referrer&quot; content=&quot;no-referrer&quot;&gt;
+&lt;meta http-equiv=&quot;Content-Security-Policy&quot; content=&quot;default-src &#x27;none&#x27;; script-src &#x27;unsafe-inline&#x27; &#x27;unsafe-eval&#x27; &#x27;wasm-unsafe-eval&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; style-src &#x27;unsafe-inline&#x27; blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; img-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; font-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; media-src blob: data: https://cdnjs.cloudflare.com https://cdn.jsdelivr.net https://esm.sh https://fonts.bunny.net https://fonts.googleapis.com https://fonts.gstatic.com https://unpkg.com; worker-src blob:; connect-src blob: data:; frame-src &#x27;none&#x27;; object-src &#x27;none&#x27;; base-uri &#x27;none&#x27;; form-action &#x27;none&#x27;&quot;&gt;
+&lt;title&gt;Corsa Da Ufficio&lt;/title&gt;
+&lt;style&gt;:root {
+  color-scheme: light dark;
+  background-color: var(--background) !important;
+
+  /* Agent-facing contract; keep in sync with SKILL.md. */
+  --background: light-dark(rgb(255 255 255), rgb(24 24 24));
+  --foreground: light-dark(rgb(26 28 31), rgb(255 255 255));
+  --card: color-mix(in oklab, var(--foreground) 5%, transparent);
+  --card-foreground: var(--foreground);
+  --popover: light-dark(rgb(255 255 255), rgb(45 45 45));
+  --popover-foreground: var(--foreground);
+  --primary: light-dark(rgb(51 156 255), rgb(131 195 255));
+  --primary-foreground: light-dark(rgb(255 255 255), rgb(13 13 13));
+  --secondary: light-dark(rgb(255 255 255 / 96%), rgb(54 54 54 / 96%));
+  --secondary-foreground: var(--foreground);
+  --muted: color-mix(in srgb, var(--foreground) 10%, transparent);
+  --muted-foreground: light-dark(
+    rgb(26 28 31 / 49.4%),
+    rgb(255 255 255 / 49.8%)
+  );
+  --accent: light-dark(rgb(229 242 255), rgb(13 39 63));
+  --accent-foreground: var(--primary);
+  --destructive: light-dark(rgb(226 85 7), rgb(255 133 73));
+  --border: light-dark(rgb(26 28 31 / 8%), rgb(255 255 255 / 8.2%));
+  --input: light-dark(
+    rgb(26 28 31 / 11.8%),
+    color-mix(in oklab, rgb(0 0 0) 10%, transparent)
+  );
+  --ring: light-dark(rgb(51 156 255), rgb(131 195 255 / 76%));
+  --font-size-base: 14px;
+  --viz-series-1: var(--primary);
+  --viz-series-2: light-dark(rgb(243 136 59), rgb(245 154 86));
+  --viz-series-3: light-dark(rgb(93 201 119), rgb(116 213 139));
+  --viz-series-4: light-dark(rgb(235 119 177), rgb(240 143 192));
+  --viz-series-5: light-dark(rgb(155 121 236), rgb(170 145 239));
+  --viz-series-6: light-dark(rgb(58 185 177), rgb(90 203 194));
+
+  /* Internal implementation variables; not part of the agent contract. */
+  --font-sans: -apple-system, system-ui, &quot;Segoe UI&quot;, sans-serif;
+  --font-mono:
+    ui-monospace, SFMono-Regular, &quot;SF Mono&quot;, Menlo, Consolas, &quot;Liberation Mono&quot;,
+    monospace;
+  --font-size-normal: max(11px, var(--font-size-base));
+  --font-size-tooltip: calc(var(--font-size-base) - 1px);
+  --font-size-small: max(11px, calc(var(--font-size-base) - 2px));
+  --font-size-h1: calc(var(--font-size-normal) * 1.7142857143);
+  --font-size-h2: calc(var(--font-size-normal) * 1.4285714286);
+  --font-size-h3: calc(var(--font-size-normal) * 1.2857142857);
+  --font-weight-normal: 430;
+  --font-weight-medium: 500;
+  --line-height-normal: calc(var(--font-size-normal) * 1.5);
+  --line-height-tooltip: calc(var(--font-size-tooltip) * 1.4285714286);
+  --line-height-small: calc(var(--font-size-small) + 4px);
+  --radius: 12.5px;
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-2xl: calc(var(--radius) * 1.6);
+  --radius-full: 9999px;
+  --shadow-sm: 0 1px 2px -1px rgb(0 0 0 / 8%);
+  --checkmark-image: url(&quot;data:image/svg+xml,%3Csvg xmlns=&#x27;http://www.w3.org/2000/svg&#x27; viewBox=&#x27;0 0 17 17&#x27;%3E%3Cpath d=&#x27;M12.8961 3.64101C13.1297 3.41418 13.4984 3.37523 13.7779 3.56581C14.0571 3.75635 14.1554 4.11331 14.0299 4.41347L13.9615 4.53847L7.71151 13.7045C7.59411 13.8767 7.4063 13.9877 7.19881 14.0072C6.99136 14.0267 6.78564 13.9533 6.63826 13.806L2.88826 10.056L2.79842 9.9457C2.6192 9.67407 2.64927 9.30496 2.88826 9.06581C3.12738 8.82669 3.49647 8.79676 3.76815 8.97597L3.8785 9.06581L7.03084 12.2182L12.8053 3.74941L12.8961 3.64101Z&#x27;/%3E%3C/svg%3E&quot;);
+
+  /* Legacy aliases; not part of the current agent contract. */
+  --viz-bg: transparent;
+  --viz-panel: var(--card);
+  --viz-border: var(--border);
+  --viz-text: var(--foreground);
+  --viz-muted: var(--muted-foreground);
+  --viz-accent: var(--primary);
+  --viz-accent-text: var(--primary-foreground);
+  --viz-accent-bg: var(--accent);
+  --viz-font-size: var(--font-size-base);
+  --viz-warning: var(--destructive);
+  --color-background-primary: var(--background);
+  --color-text-primary: var(--foreground);
+  --color-border-secondary: var(--border);
+}
+
+:root[data-theme=&quot;light&quot;] {
+  color-scheme: light;
+}
+
+:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html &gt; body {
+  margin: 0;
+  padding: 5px;
+  color: var(--foreground);
+  background: transparent !important;
+  font-family: var(--font-sans);
+  font-size: var(--font-size-normal);
+  font-weight: var(--font-weight-normal);
+  line-height: var(--line-height-normal);
+}
+
+a {
+  color: color-mix(in srgb, var(--viz-accent) 80%, var(--viz-text) 20%);
+  cursor: pointer;
+  font-weight: var(--viz-font-weight-medium);
+  text-decoration: none;
+  text-underline-offset: 2px;
+}
+
+a:is(:hover, :focus-visible) {
+  text-decoration-line: underline;
+  text-decoration-style: dashed;
+  text-decoration-thickness: 0.5px;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin-block: 0;
+}
+
+h1 {
+  font-size: var(--font-size-h1);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h2 {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-size: var(--font-size-h3);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.3;
+}
+
+b,
+strong,
+th {
+  font-weight: var(--font-weight-medium);
+}
+
+code:not(pre code) {
+  display: inline;
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  corner-shape: superellipse(1.5);
+  background: var(--muted);
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  word-break: break-word;
+}
+
+#widget {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+  background: transparent !important;
+}
+
+.card {
+  min-width: 0;
+  padding: 12px;
+  overflow: hidden;
+  overflow-wrap: break-word;
+  border-radius: var(--radius-2xl);
+  corner-shape: superellipse(1.5);
+  color: var(--card-foreground);
+  background: var(--card);
+}
+
+#widget &gt; :not(.card) {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+.tooltip {
+  position: fixed;
+  z-index: 50;
+  top: 0;
+  left: 0;
+  width: max-content;
+  max-width: min(
+    20rem,
+    var(--tooltip-available-width, calc(100vw - 10px)),
+    calc(100vw - 10px)
+  );
+  max-height: min(
+    var(--tooltip-available-height, calc(100vh - 10px)),
+    calc(100vh - 10px)
+  );
+  padding: 4px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  corner-shape: superellipse(1.5);
+  color: var(--popover-foreground);
+  background: var(--popover);
+  box-shadow: none;
+  font-size: var(--font-size-tooltip);
+  line-height: var(--line-height-tooltip);
+  overflow-wrap: break-word;
+  white-space: normal;
+  pointer-events: none;
+  user-select: none;
+}
+
+.viz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(max(180px, 24%), 1fr));
+  gap: 10px;
+}
+
+.viz-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.viz-stat-value {
+  font-size: var(--font-size-h2);
+  font-weight: var(--font-weight-medium);
+  line-height: 1.25;
+}
+
+.viz-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.viz-badge {
+  padding: 3px 8px;
+  border-radius: var(--radius-full);
+  color: var(--accent-foreground);
+  background: var(--accent);
+  font-weight: var(--font-weight-medium);
+}
+
+small,
+.text-small,
+.viz-badge {
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+
+.text-muted {
+  color: var(--muted-foreground);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.viz-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.viz-controls &gt; .form-label {
+  display: grid;
+  min-width: min(100%, 260px);
+  flex: 1 1 280px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 2px 12px;
+  margin-bottom: 0;
+}
+
+.viz-controls &gt; .form-label &gt; :is(.form-control, .form-range, .form-select) {
+  grid-column: 1 / -1;
+}
+
+.btn,
+.form-check-input,
+.form-control,
+.form-range,
+.form-select {
+  font: inherit;
+}
+
+.btn {
+  appearance: button;
+  display: inline-flex;
+  inline-size: fit-content;
+  max-inline-size: 100%;
+  min-height: 28px;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin: 0;
+  padding: 0 8px;
+  -webkit-app-region: no-drag;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: superellipse(1.5);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: var(--cursor-interaction, pointer);
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  -webkit-font-smoothing: antialiased;
+}
+
+.btn:is(.btn-block, .viz-tile) {
+  inline-size: 100%;
+}
+
+.btn.viz-tile {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+a.btn {
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.btn:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn-primary {
+  border-color: transparent;
+  color: var(--primary-foreground);
+  background: var(--foreground);
+  background-clip: padding-box;
+}
+
+.btn-primary .text-muted {
+  color: color-mix(in srgb, var(--primary-foreground) 50%, transparent);
+}
+
+.btn-primary:not(:disabled):hover {
+  background: color-mix(in srgb, var(--foreground) 80%, transparent);
+  background-clip: padding-box;
+}
+
+.btn-ghost {
+  border-color: transparent;
+  color: var(--muted-foreground);
+  background: transparent;
+}
+
+.btn-ghost:not(:disabled):hover {
+  color: var(--foreground);
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+[data-lucide] {
+  stroke-width: 1.6;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--foreground);
+}
+
+.form-control {
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  padding: 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: superellipse(1.5);
+  color: var(--foreground);
+  background: var(--secondary);
+}
+
+.form-control::placeholder {
+  color: var(--muted-foreground);
+}
+
+.form-control[type=&quot;file&quot;] {
+  padding: 0;
+  overflow: hidden;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control[type=&quot;file&quot;]::file-selector-button {
+  min-height: 26px;
+  margin-right: 8px;
+  padding: 0 8px;
+  border: 0;
+  border-right: 1px solid var(--input);
+  color: var(--secondary-foreground);
+  background: var(--secondary);
+  cursor: inherit;
+  font: inherit;
+}
+
+.form-control[type=&quot;file&quot;]:not(:disabled):hover::file-selector-button {
+  background: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-control-color[type=&quot;color&quot;] {
+  width: 40px;
+  height: 28px;
+  padding: 3px;
+  cursor: var(--cursor-interaction, pointer);
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+.form-control-color[type=&quot;color&quot;]::-webkit-color-swatch {
+  border: 0;
+  border-radius: calc(var(--radius-lg) - 4px);
+  corner-shape: superellipse(1.5);
+}
+
+textarea.form-control {
+  height: auto;
+  min-height: 72px;
+  padding: 8px 10px;
+  resize: vertical;
+}
+
+.form-control:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-control:disabled,
+.form-select:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.form-select {
+  appearance: none;
+  display: block;
+  width: 100%;
+  min-height: 28px;
+  margin: 0;
+  padding: 0 32px 0 8px;
+  outline: none;
+  border: 1px solid var(--input);
+  border-radius: var(--radius-lg);
+  corner-shape: superellipse(1.5);
+  color: var(--foreground);
+  background-color: var(--secondary);
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--muted-foreground) 50%),
+    linear-gradient(135deg, var(--muted-foreground) 50%, transparent 50%);
+  background-position:
+    calc(100% - 14px) 50%,
+    calc(100% - 10px) 50%;
+  background-repeat: no-repeat;
+  background-size: 4px 4px;
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-select:not(:disabled):hover {
+  background-color: color-mix(in srgb, var(--foreground) 6%, var(--secondary));
+}
+
+.form-select:focus-visible {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-check {
+  display: flex;
+  min-height: 20px;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-check-input {
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  flex: 0 0 auto;
+  margin: 0;
+  border: 1px solid var(--input);
+  color: var(--primary-foreground);
+  background-color: transparent;
+  cursor: var(--cursor-interaction, default);
+  transition:
+    background-color 150ms,
+    border-color 150ms,
+    box-shadow 150ms;
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;] {
+  border-color: var(--input);
+  border-radius: var(--radius-sm);
+  corner-shape: superellipse(1.5);
+  background-color: var(--secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input:not(:disabled):not(:checked):hover {
+  background-color: var(--card);
+}
+
+.form-check:not(.form-switch) .form-check-input[type=&quot;checkbox&quot;]:checked {
+  border-color: var(--primary);
+  background-color: var(--primary);
+}
+
+.form-check:not(.form-switch)
+  .form-check-input[type=&quot;checkbox&quot;]:checked::before {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--primary-foreground);
+  content: &quot;&quot;;
+  mask: var(--checkmark-image) center / 12px 12px no-repeat;
+}
+
+.form-check-input[type=&quot;radio&quot;] {
+  width: 14px;
+  height: 14px;
+  border-radius: var(--radius-full);
+}
+
+.form-check-input[type=&quot;radio&quot;]:checked {
+  border: 2px solid var(--primary);
+  background:
+    radial-gradient(circle, var(--primary-foreground) 0 2.5px, transparent 3px),
+    var(--primary);
+}
+
+.form-check:not(.form-switch) .form-check-input:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled {
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+.form-check:not(.form-switch) .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+}
+
+.form-switch .form-check-input:disabled,
+.form-switch .form-check-input:disabled + .form-check-label {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.form-check-label {
+  color: var(--foreground);
+  cursor: var(--cursor-interaction, default);
+}
+
+.form-switch .form-check-input {
+  position: relative;
+  width: 32px;
+  height: 20px;
+  border: 0;
+  border-radius: var(--radius-full);
+  background: var(--muted);
+  box-shadow: none;
+  transition: background-color 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input::before {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 16px;
+  height: 16px;
+  box-sizing: border-box;
+  border: 1px solid light-dark(var(--primary-foreground), var(--foreground));
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+  box-shadow: var(--shadow-sm);
+  content: &quot;&quot;;
+  transform: translate(2px, -50%);
+  transition: transform 200ms cubic-bezier(0, 0, 0.2, 1);
+}
+
+.form-switch .form-check-input:checked {
+  background: var(--primary);
+}
+
+.form-switch .form-check-input:checked::before {
+  transform: translate(14px, -50%);
+}
+
+.form-switch .form-check-input:focus-visible {
+  box-shadow: 0 0 0 2px var(--ring);
+}
+
+.form-range {
+  appearance: none;
+  display: block;
+  width: 100%;
+  height: 28px;
+  flex: 1;
+  margin: 0;
+  padding: 0;
+  outline: none;
+  border: 0;
+  accent-color: var(--primary);
+  background: linear-gradient(
+      color-mix(in srgb, var(--foreground) 7%, transparent),
+      color-mix(in srgb, var(--foreground) 7%, transparent)
+    )
+    center / 100% 2px no-repeat;
+}
+
+.form-range::-webkit-slider-runnable-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-webkit-slider-thumb {
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: 4px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-webkit-slider-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range::-moz-range-track {
+  height: 28px;
+  background: transparent;
+}
+
+.form-range::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-full);
+  background: light-dark(var(--primary-foreground), var(--foreground));
+}
+
+.form-range:focus-visible::-moz-range-thumb {
+  border-color: var(--ring);
+  box-shadow: inset 0 0 0 1px var(--ring);
+}
+
+.form-range:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
+
+.btn:not(.btn-primary, .viz-tile):is(
+    [aria-pressed=&quot;true&quot;],
+    [aria-selected=&quot;true&quot;],
+    .is-selected
+  ) {
+  border-color: var(--primary);
+  color: var(--primary-foreground);
+  background: var(--primary);
+}
+
+.btn.viz-tile:is([aria-pressed=&quot;true&quot;], [aria-selected=&quot;true&quot;], .is-selected) {
+  border-color: var(--primary);
+  box-shadow: inset 0 0 0 1px var(--primary);
+}
+
+.btn:focus-visible {
+  outline: 2px solid var(--ring);
+  outline-offset: 2px;
+}
+
+svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+#widget &gt; svg {
+  width: 100%;
+}
+
+.text-warning,
+.text-destructive {
+  color: var(--destructive);
+}
+
+html&gt;body{padding:0}&lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;div id=&quot;office-chair-race&quot;&gt;
+  &lt;style&gt;
+    #office-chair-race {
+      display: grid;
+      gap: 12px;
+      min-width: 0;
+      width: 100%;
+      color: var(--foreground);
+    }
+
+    #office-chair-race .ocr-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    #office-chair-race .ocr-hud,
+    #office-chair-race .ocr-actions,
+    #office-chair-race .ocr-track-picker,
+    #office-chair-race .ocr-touch {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    #office-chair-race .ocr-stage {
+      position: relative;
+      overflow: hidden;
+      min-width: 0;
+      width: 100%;
+      padding: 0;
+    }
+
+    #office-chair-race canvas {
+      display: block;
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      touch-action: none;
+    }
+
+    #office-chair-race .ocr-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+
+    #office-chair-race .ocr-help {
+      margin: 0;
+    }
+
+    #office-chair-race .ocr-status {
+      min-height: 1.4em;
+      margin: 0;
+    }
+
+    #office-chair-race .ocr-track-picker {
+      min-width: min(100%, 280px);
+    }
+
+    #office-chair-race .ocr-track-picker .form-select {
+      min-width: 220px;
+    }
+
+    @media (max-width: 560px) {
+      #office-chair-race .ocr-toolbar,
+      #office-chair-race .ocr-footer {
+        align-items: stretch;
+        flex-direction: column;
+      }
+
+      #office-chair-race .ocr-actions,
+      #office-chair-race .ocr-touch {
+        justify-content: center;
+      }
+
+      #office-chair-race .ocr-track-picker .form-select {
+        min-width: 0;
+        width: 100%;
+      }
+    }
+  &lt;/style&gt;
+
+  &lt;div class=&quot;ocr-toolbar&quot;&gt;
+    &lt;div class=&quot;ocr-hud&quot; aria-label=&quot;Stato gara&quot;&gt;
+      &lt;span class=&quot;viz-badge&quot; id=&quot;ocr-race&quot;&gt;Gara 1 / 10&lt;/span&gt;
+      &lt;span class=&quot;viz-badge&quot; id=&quot;ocr-lap&quot;&gt;Giro 1 / 3&lt;/span&gt;
+      &lt;span class=&quot;viz-badge&quot; id=&quot;ocr-time&quot;&gt;Tempo 00:00.0&lt;/span&gt;
+      &lt;span class=&quot;viz-badge&quot; id=&quot;ocr-boost&quot;&gt;Turbo 40%&lt;/span&gt;
+    &lt;/div&gt;
+    &lt;div class=&quot;ocr-actions&quot;&gt;
+      &lt;button class=&quot;btn btn-primary&quot; id=&quot;ocr-start&quot; type=&quot;button&quot;&gt;Inizia la gara&lt;/button&gt;
+      &lt;button class=&quot;btn btn-ghost&quot; id=&quot;ocr-sound&quot; type=&quot;button&quot; aria-pressed=&quot;false&quot;&gt;Audio: sì&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;ocr-track-picker&quot;&gt;
+    &lt;label class=&quot;form-label&quot; for=&quot;ocr-track&quot;&gt;Scegli la pista&lt;/label&gt;
+    &lt;select class=&quot;form-select&quot; id=&quot;ocr-track&quot; aria-label=&quot;Scegli una delle dieci gare&quot;&gt;&lt;/select&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;card ocr-stage&quot;&gt;
+    &lt;canvas id=&quot;ocr-canvas&quot; width=&quot;960&quot; height=&quot;540&quot; role=&quot;img&quot; aria-label=&quot;Percorso di gara visto dall&#x27;alto in un ufficio. Un impiegato corre su una sedia con le rotelle attorno alle scrivanie.&quot;&gt;&lt;/canvas&gt;
+  &lt;/div&gt;
+
+  &lt;div class=&quot;ocr-footer&quot;&gt;
+    &lt;p class=&quot;text-small text-muted ocr-help&quot;&gt;Frecce / WASD per guidare · Spazio per il turbo · Raccogli i caffè · Evita robot e macchie&lt;/p&gt;
+    &lt;div class=&quot;ocr-touch&quot; aria-label=&quot;Comandi touch&quot;&gt;
+      &lt;button class=&quot;btn&quot; type=&quot;button&quot; data-key=&quot;left&quot; aria-label=&quot;Gira a sinistra&quot;&gt;←&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; type=&quot;button&quot; data-key=&quot;up&quot; aria-label=&quot;Accelera&quot;&gt;↑&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; type=&quot;button&quot; data-key=&quot;down&quot; aria-label=&quot;Frena&quot;&gt;↓&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; type=&quot;button&quot; data-key=&quot;right&quot; aria-label=&quot;Gira a destra&quot;&gt;→&lt;/button&gt;
+      &lt;button class=&quot;btn&quot; type=&quot;button&quot; data-key=&quot;boost&quot; aria-label=&quot;Usa il turbo&quot;&gt;Turbo&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+  &lt;p class=&quot;text-small ocr-status&quot; id=&quot;ocr-status&quot; aria-live=&quot;polite&quot;&gt;Gara 1 di 10: la riunione comincia tra pochissimo.&lt;/p&gt;
+
+  &lt;script&gt;
+    (() =&gt; {
+      const root = document.getElementById(&#x27;office-chair-race&#x27;);
+      if (!root || root.dataset.ready) return;
+      root.dataset.ready = &#x27;true&#x27;;
+
+      const canvas = document.getElementById(&#x27;ocr-canvas&#x27;);
+      const ctx = canvas.getContext(&#x27;2d&#x27;);
+      const startBtn = document.getElementById(&#x27;ocr-start&#x27;);
+      const soundBtn = document.getElementById(&#x27;ocr-sound&#x27;);
+      const trackSelect = document.getElementById(&#x27;ocr-track&#x27;);
+      const raceEl = document.getElementById(&#x27;ocr-race&#x27;);
+      const lapEl = document.getElementById(&#x27;ocr-lap&#x27;);
+      const timeEl = document.getElementById(&#x27;ocr-time&#x27;);
+      const boostEl = document.getElementById(&#x27;ocr-boost&#x27;);
+      const statusEl = document.getElementById(&#x27;ocr-status&#x27;);
+      const W = 960;
+      const H = 540;
+      const reducedMotion = window.matchMedia(&#x27;(prefers-reduced-motion: reduce)&#x27;).matches;
+
+      const colorProbe = document.createElement(&#x27;span&#x27;);
+      colorProbe.style.position = &#x27;absolute&#x27;;
+      colorProbe.style.visibility = &#x27;hidden&#x27;;
+      colorProbe.style.pointerEvents = &#x27;none&#x27;;
+      root.appendChild(colorProbe);
+      const color = (name, fallback) =&gt; {
+        colorProbe.style.backgroundColor = &#x27;&#x27;;
+        colorProbe.style.backgroundColor = `var(${name}, ${fallback})`;
+        return getComputedStyle(colorProbe).backgroundColor || fallback;
+      };
+      const palette = {
+        background: color(&#x27;--background&#x27;, &#x27;Canvas&#x27;),
+        foreground: color(&#x27;--foreground&#x27;, &#x27;CanvasText&#x27;),
+        card: color(&#x27;--card&#x27;, &#x27;Canvas&#x27;),
+        cardFg: color(&#x27;--card-foreground&#x27;, &#x27;CanvasText&#x27;),
+        primary: color(&#x27;--primary&#x27;, &#x27;CanvasText&#x27;),
+        primaryFg: color(&#x27;--primary-foreground&#x27;, &#x27;Canvas&#x27;),
+        secondary: color(&#x27;--secondary&#x27;, &#x27;ButtonFace&#x27;),
+        secondaryFg: color(&#x27;--secondary-foreground&#x27;, &#x27;ButtonText&#x27;),
+        muted: color(&#x27;--muted&#x27;, &#x27;ButtonFace&#x27;),
+        mutedFg: color(&#x27;--muted-foreground&#x27;, &#x27;GrayText&#x27;),
+        accent: color(&#x27;--accent&#x27;, &#x27;Highlight&#x27;),
+        accentFg: color(&#x27;--accent-foreground&#x27;, &#x27;HighlightText&#x27;),
+        destructive: color(&#x27;--destructive&#x27;, &#x27;Mark&#x27;),
+        border: color(&#x27;--border&#x27;, &#x27;GrayText&#x27;),
+        s1: color(&#x27;--viz-series-1&#x27;, &#x27;Highlight&#x27;),
+        s2: color(&#x27;--viz-series-2&#x27;, &#x27;CanvasText&#x27;),
+        s3: color(&#x27;--viz-series-3&#x27;, &#x27;GrayText&#x27;),
+        s4: color(&#x27;--viz-series-4&#x27;, &#x27;Highlight&#x27;),
+        s5: color(&#x27;--viz-series-5&#x27;, &#x27;CanvasText&#x27;)
+      };
+      colorProbe.remove();
+
+      const keys = { up: false, down: false, left: false, right: false, boost: false };
+      const player = { x: 158, y: 438, vx: 0, vy: 0, angle: 0, r: 15, boost: 40, skid: 0, hit: 0 };
+      const checkpoint = (x, y, r = 58) =&gt; ({ x, y, r });
+      const coffee = (x, y) =&gt; ({ x, y, active: true, respawn: 0 });
+      const robot = (x, y, axis, range, speed, phase = 0) =&gt; ({ x, y, baseX: x, baseY: y, axis, range, speed, phase, r: 18 });
+      const tracks = [
+        {
+          name: &#x27;Open Space Sprint&#x27;, laps: 3, theme: &#x27;open&#x27;, start: { x: 158, y: 438, angle: 0 },
+          intro: &#x27;Il classico giro dell’open space: tre tornate attorno alle scrivanie.&#x27;,
+          route: [[158,438],[820,438],[855,385],[855,105],[145,105],[105,145],[105,385],[158,438]],
+          obstacles: [
+            { x:245,y:156,w:205,h:88,kind:&#x27;desk&#x27; }, { x:510,y:156,w:205,h:88,kind:&#x27;desk&#x27; },
+            { x:245,y:296,w:205,h:88,kind:&#x27;desk&#x27; }, { x:510,y:296,w:205,h:88,kind:&#x27;desk&#x27; },
+            { x:54,y:214,w:58,h:124,kind:&#x27;archive&#x27; }, { x:848,y:210,w:58,h:126,kind:&#x27;archive&#x27; }
+          ],
+          checkpoints: [checkpoint(820,438,70),checkpoint(820,104,70),checkpoint(145,104,70),checkpoint(158,438,64)],
+          coffees: [coffee(430,449),coffee(800,317),coffee(584,103),coffee(165,285)],
+          spills: [{x:625,y:450,rx:36,ry:17,a:.1},{x:799,y:166,rx:29,ry:16,a:-.25},{x:360,y:103,rx:33,ry:15,a:.18}],
+          robots: [robot(780,285,&#x27;y&#x27;,88,1.15),robot(485,110,&#x27;x&#x27;,105,.9,2.4)]
+        },
+        {
+          name: &#x27;Slalom delle Scrivanie&#x27;, laps: 2, theme: &#x27;slalom&#x27;, start: { x: 88, y: 450, angle: 0 },
+          intro: &#x27;Una serpentina veloce tra postazioni alternate e curve strette.&#x27;,
+          route: [[88,450],[190,420],[350,265],[520,420],[690,250],[850,110],[610,92],[330,92],[88,150],[88,450]],
+          obstacles: [
+            {x:215,y:300,w:90,h:135,kind:&#x27;desk&#x27;},{x:365,y:145,w:90,h:145,kind:&#x27;desk&#x27;},
+            {x:520,y:300,w:90,h:135,kind:&#x27;desk&#x27;},{x:675,y:145,w:90,h:145,kind:&#x27;desk&#x27;},
+            {x:820,y:280,w:70,h:145,kind:&#x27;archive&#x27;}
+          ],
+          checkpoints: [checkpoint(190,420),checkpoint(350,265),checkpoint(520,420),checkpoint(690,250),checkpoint(850,110),checkpoint(330,92),checkpoint(88,450,55)],
+          coffees: [coffee(285,215),coffee(455,390),coffee(620,190),coffee(800,100)],
+          spills: [{x:350,y:420,rx:30,ry:15,a:.2},{x:610,y:255,rx:32,ry:14,a:-.2}],
+          robots: [robot(485,105,&#x27;x&#x27;,115,1.25,1.1)]
+        },
+        {
+          name: &#x27;Labirinto dell’Archivio&#x27;, laps: 1, theme: &#x27;archive&#x27;, start: { x: 92, y: 455, angle: 0 },
+          intro: &#x27;Trova l’uscita tra scaffali, faldoni e corridoi senza vicoli ciechi.&#x27;,
+          route: [[92,455],[340,455],[340,265],[105,265],[105,105],[545,105],[545,430],[820,430],[820,105],[705,105],[705,260],[92,455]],
+          obstacles: [
+            {x:210,y:72,w:65,h:150,kind:&#x27;archive&#x27;},{x:210,y:310,w:65,h:175,kind:&#x27;archive&#x27;},
+            {x:405,y:170,w:65,h:245,kind:&#x27;archive&#x27;},{x:610,y:72,w:65,h:150,kind:&#x27;archive&#x27;},
+            {x:610,y:310,w:65,h:175,kind:&#x27;archive&#x27;},{x:790,y:180,w:95,h:120,kind:&#x27;archive&#x27;}
+          ],
+          checkpoints: [checkpoint(340,455),checkpoint(105,265),checkpoint(545,105),checkpoint(545,430),checkpoint(820,105),checkpoint(705,260),checkpoint(92,455,52)],
+          coffees: [coffee(335,365),coffee(305,105),coffee(540,270),coffee(820,355)],
+          spills: [{x:330,y:270,rx:26,ry:13,a:0},{x:718,y:432,rx:34,ry:15,a:.2}],
+          robots: [robot(330,260,&#x27;y&#x27;,78,.85),robot(720,260,&#x27;y&#x27;,70,1.05,2)]
+        },
+        {
+          name: &#x27;Corridoio delle Stampanti&#x27;, laps: 3, theme: &#x27;print&#x27;, start: { x: 110, y: 430, angle: 0 },
+          intro: &#x27;Un anello tecnico tra stampanti, toner e carrelli in movimento.&#x27;,
+          route: [[110,430],[820,430],[860,350],[860,120],[710,90],[230,90],[90,150],[90,430]],
+          obstacles: [
+            {x:220,y:175,w:520,h:62,kind:&#x27;printer&#x27;},{x:220,y:305,w:520,h:62,kind:&#x27;printer&#x27;},
+            {x:790,y:200,w:80,h:110,kind:&#x27;archive&#x27;},{x:75,y:210,w:80,h:110,kind:&#x27;printer&#x27;}
+          ],
+          checkpoints: [checkpoint(820,430),checkpoint(860,150),checkpoint(500,90),checkpoint(110,120),checkpoint(110,430,58)],
+          coffees: [coffee(420,430),coffee(820,340),coffee(610,90),coffee(130,150)],
+          spills: [{x:650,y:430,rx:35,ry:14,a:.05},{x:330,y:92,rx:27,ry:13,a:-.1}],
+          robots: [robot(480,270,&#x27;x&#x27;,220,1.15),robot(850,270,&#x27;y&#x27;,95,.95,1.5)]
+        },
+        {
+          name: &#x27;Mensa Express&#x27;, laps: 2, theme: &#x27;canteen&#x27;, start: { x: 100, y: 445, angle: 0 },
+          intro: &#x27;Taglia tra i tavoli della mensa e non scivolare sul caffè rovesciato.&#x27;,
+          route: [[100,445],[835,445],[835,95],[560,95],[560,270],[385,270],[385,95],[100,95],[100,445]],
+          obstacles: [
+            {x:175,y:165,w:135,h:75,kind:&#x27;table&#x27;},{x:175,y:310,w:135,h:75,kind:&#x27;table&#x27;},
+            {x:420,y:345,w:125,h:75,kind:&#x27;table&#x27;},{x:650,y:165,w:135,h:75,kind:&#x27;table&#x27;},
+            {x:650,y:310,w:135,h:75,kind:&#x27;table&#x27;},{x:435,y:115,w:110,h:75,kind:&#x27;counter&#x27;}
+          ],
+          checkpoints: [checkpoint(835,445),checkpoint(835,95),checkpoint(560,270),checkpoint(385,270),checkpoint(100,95),checkpoint(100,445,58)],
+          coffees: [coffee(350,445),coffee(835,270),coffee(585,95),coffee(385,320),coffee(100,245)],
+          spills: [{x:560,y:445,rx:38,ry:18,a:.1},{x:820,y:270,rx:30,ry:16,a:-.2},{x:385,y:180,rx:34,ry:15,a:.3},{x:100,y:330,rx:28,ry:14,a:0}],
+          robots: [robot(570,270,&#x27;x&#x27;,155,1.1,1)]
+        },
+        {
+          name: &#x27;Riunione Impossibile&#x27;, laps: 2, theme: &#x27;meeting&#x27;, start: { x: 115, y: 450, angle: 0 },
+          intro: &#x27;Il tavolo riunioni occupa tutto: domina l’anello e il passaggio interno.&#x27;,
+          route: [[115,450],[835,450],[860,270],[835,90],[480,90],[480,165],[770,270],[480,375],[480,450],[115,450]],
+          obstacles: [
+            {x:250,y:185,w:460,h:170,kind:&#x27;meeting&#x27;},{x:70,y:150,w:105,h:190,kind:&#x27;sofa&#x27;},
+            {x:780,y:165,w:105,h:190,kind:&#x27;sofa&#x27;}
+          ],
+          checkpoints: [checkpoint(835,450),checkpoint(860,270),checkpoint(835,90),checkpoint(480,90),checkpoint(770,270),checkpoint(480,450),checkpoint(115,450,58)],
+          coffees: [coffee(360,450),coffee(850,365),coffee(650,90),coffee(750,400),coffee(170,450)],
+          spills: [{x:600,y:450,rx:32,ry:15,a:.1},{x:845,y:120,rx:27,ry:13,a:-.2}],
+          robots: [robot(850,270,&#x27;y&#x27;,115,1.1),robot(480,420,&#x27;x&#x27;,180,.85,2.2)]
+        },
+        {
+          name: &#x27;Trasloco Lampo&#x27;, laps: 2, theme: &#x27;moving&#x27;, start: { x: 85, y: 455, angle: 0 },
+          intro: &#x27;Scatoloni ovunque: scegli la traiettoria e lascia indietro i carrelli.&#x27;,
+          route: [[85,455],[250,410],[390,455],[540,360],[700,445],[860,330],[760,190],[860,90],[520,105],[350,180],[85,95],[85,455]],
+          obstacles: [
+            {x:175,y:340,w:70,h:70,kind:&#x27;box&#x27;},{x:315,y:370,w:80,h:65,kind:&#x27;box&#x27;},
+            {x:455,y:285,w:75,h:75,kind:&#x27;box&#x27;},{x:600,y:365,w:85,h:65,kind:&#x27;box&#x27;},
+            {x:730,y:275,w:70,h:70,kind:&#x27;box&#x27;},{x:650,y:145,w:80,h:70,kind:&#x27;box&#x27;},
+            {x:445,y:125,w:70,h:70,kind:&#x27;box&#x27;},{x:255,y:160,w:80,h:70,kind:&#x27;box&#x27;}
+          ],
+          checkpoints: [checkpoint(250,410),checkpoint(540,360),checkpoint(860,330),checkpoint(760,190),checkpoint(860,90),checkpoint(350,180),checkpoint(85,95),checkpoint(85,455,55)],
+          coffees: [coffee(360,315),coffee(570,420),coffee(820,245),coffee(560,105),coffee(145,200)],
+          spills: [{x:470,y:450,rx:27,ry:13,a:.1},{x:780,y:115,rx:30,ry:14,a:-.2}],
+          robots: [robot(300,280,&#x27;x&#x27;,170,1.35),robot(690,260,&#x27;y&#x27;,115,1.1,1.6)]
+        },
+        {
+          name: &#x27;Piano Executive&#x27;, laps: 3, theme: &#x27;executive&#x27;, start: { x: 120, y: 430, angle: 0 },
+          intro: &#x27;Pochi ostacoli, curve larghe e velocità massima nel piano dei dirigenti.&#x27;,
+          route: [[120,430],[820,430],[865,330],[865,115],[780,82],[180,82],[85,155],[85,355],[120,430]],
+          obstacles: [
+            {x:245,y:175,w:205,h:95,kind:&#x27;executive&#x27;},{x:510,y:175,w:205,h:95,kind:&#x27;executive&#x27;},
+            {x:340,y:325,w:280,h:85,kind:&#x27;sofa&#x27;},{x:70,y:235,w:85,h:85,kind:&#x27;plant&#x27;},
+            {x:805,y:225,w:85,h:85,kind:&#x27;plant&#x27;}
+          ],
+          checkpoints: [checkpoint(820,430),checkpoint(865,210),checkpoint(780,82),checkpoint(410,82),checkpoint(85,155),checkpoint(120,430,58)],
+          coffees: [coffee(475,450),coffee(850,360),coffee(600,82),coffee(110,180)],
+          spills: [{x:700,y:430,rx:34,ry:14,a:.05}],
+          robots: [robot(480,130,&#x27;x&#x27;,240,1.25)]
+        },
+        {
+          name: &#x27;Notte in Ufficio&#x27;, laps: 2, theme: &#x27;night&#x27;, start: { x: 105, y: 445, angle: 0 },
+          intro: &#x27;Luci basse, passaggi stretti e robot più aggressivi nel turno di notte.&#x27;,
+          route: [[105,445],[430,445],[430,330],[820,330],[850,100],[530,100],[530,225],[160,225],[160,100],[105,100],[105,445]],
+          obstacles: [
+            {x:220,y:350,w:160,h:72,kind:&#x27;desk&#x27;},{x:520,y:365,w:240,h:72,kind:&#x27;desk&#x27;},
+            {x:220,y:250,w:240,h:60,kind:&#x27;archive&#x27;},{x:600,y:205,w:215,h:72,kind:&#x27;desk&#x27;},
+            {x:240,y:85,w:215,h:72,kind:&#x27;desk&#x27;},{x:840,y:220,w:55,h:150,kind:&#x27;archive&#x27;}
+          ],
+          checkpoints: [checkpoint(430,445),checkpoint(820,330),checkpoint(850,100),checkpoint(530,225),checkpoint(160,225),checkpoint(160,100),checkpoint(105,445,55)],
+          coffees: [coffee(420,390),coffee(650,330),coffee(780,100),coffee(500,225),coffee(110,250)],
+          spills: [{x:500,y:445,rx:34,ry:14,a:.1},{x:820,y:165,rx:29,ry:15,a:-.2},{x:345,y:225,rx:30,ry:13,a:0}],
+          robots: [robot(480,330,&#x27;x&#x27;,130,1.45),robot(530,180,&#x27;y&#x27;,80,1.3,1.2),robot(155,325,&#x27;y&#x27;,100,1.1,2.4)]
+        },
+        {
+          name: &#x27;Gran Premio del Caffè&#x27;, laps: 3, theme: &#x27;final&#x27;, start: { x: 100, y: 450, angle: 0 },
+          intro: &#x27;La finale: curve, scatoloni, macchie e una scorta enorme di espresso.&#x27;,
+          route: [[100,450],[450,450],[590,360],[850,440],[850,240],[700,100],[480,180],[260,100],[100,210],[100,450]],
+          obstacles: [
+            {x:200,y:340,w:180,h:70,kind:&#x27;desk&#x27;},{x:500,y:390,w:160,h:70,kind:&#x27;counter&#x27;},
+            {x:700,y:300,w:110,h:85,kind:&#x27;box&#x27;},{x:700,y:130,w:120,h:75,kind:&#x27;table&#x27;},
+            {x:390,y:210,w:180,h:90,kind:&#x27;meeting&#x27;},{x:170,y:135,w:120,h:75,kind:&#x27;archive&#x27;}
+          ],
+          checkpoints: [checkpoint(450,450),checkpoint(850,440),checkpoint(850,240),checkpoint(700,100),checkpoint(480,180),checkpoint(260,100),checkpoint(100,210),checkpoint(100,450,58)],
+          coffees: [coffee(320,450),coffee(590,350),coffee(850,350),coffee(780,160),coffee(600,105),coffee(330,120),coffee(100,310)],
+          spills: [{x:430,y:380,rx:34,ry:16,a:.2},{x:835,y:270,rx:30,ry:14,a:-.1},{x:585,y:150,rx:32,ry:15,a:.15},{x:115,y:180,rx:28,ry:14,a:0}],
+          robots: [robot(600,330,&#x27;x&#x27;,150,1.35),robot(825,255,&#x27;y&#x27;,110,1.2,1.4),robot(330,115,&#x27;x&#x27;,95,1.05,2.6)]
+        }
+      ];
+      let activeTrackIndex = 0;
+      let activeTrack = tracks[0];
+      let obstacles = activeTrack.obstacles;
+      let checkpoints = activeTrack.checkpoints;
+      let coffees = activeTrack.coffees;
+      let spills = activeTrack.spills;
+      let robots = activeTrack.robots;
+      const particles = [];
+
+      let started = false;
+      let finished = false;
+      let lap = 1;
+      let nextCheckpoint = 0;
+      let insideCheckpoint = false;
+      let startTime = 0;
+      let elapsed = 0;
+      let penalty = 0;
+      let lastFrame = performance.now();
+      let messageTimer = 0;
+      let audioOn = true;
+      let audioCtx = null;
+      let bestTime = null;
+
+      tracks.forEach((track, index) =&gt; {
+        const option = document.createElement(&#x27;option&#x27;);
+        option.value = String(index);
+        option.textContent = `${index + 1}. ${track.name}`;
+        trackSelect.appendChild(option);
+      });
+
+      function readBestTime() {
+        bestTime = null;
+        try {
+          const saved = Number(localStorage.getItem(`office-chair-race-best-${activeTrackIndex}`));
+          if (saved &gt; 0) bestTime = saved;
+        } catch (_) {}
+      }
+
+      readBestTime();
+
+      function rgbaPaint(paint, alpha) {
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.fillStyle = paint;
+      }
+
+      function formatTime(seconds) {
+        const total = Math.max(0, seconds);
+        const minutes = Math.floor(total / 60);
+        const secs = Math.floor(total % 60);
+        const tenths = Math.floor((total % 1) * 10);
+        return `${String(minutes).padStart(2, &#x27;0&#x27;)}:${String(secs).padStart(2, &#x27;0&#x27;)}.${tenths}`;
+      }
+
+      function setMessage(text, duration = 2.2) {
+        statusEl.textContent = text;
+        messageTimer = duration;
+      }
+
+      function beep(freq, duration, type = &#x27;sine&#x27;, gain = 0.035) {
+        if (!audioOn) return;
+        try {
+          if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+          if (audioCtx.state === &#x27;suspended&#x27;) audioCtx.resume();
+          const osc = audioCtx.createOscillator();
+          const volume = audioCtx.createGain();
+          osc.type = type;
+          osc.frequency.value = freq;
+          volume.gain.setValueAtTime(gain, audioCtx.currentTime);
+          volume.gain.exponentialRampToValueAtTime(0.0001, audioCtx.currentTime + duration);
+          osc.connect(volume).connect(audioCtx.destination);
+          osc.start();
+          osc.stop(audioCtx.currentTime + duration);
+        } catch (_) {}
+      }
+
+      function loadTrack(index, startImmediately = false) {
+        activeTrackIndex = Math.max(0, Math.min(tracks.length - 1, Number(index) || 0));
+        activeTrack = tracks[activeTrackIndex];
+        obstacles = activeTrack.obstacles.map(item =&gt; ({ ...item }));
+        checkpoints = activeTrack.checkpoints.map(item =&gt; ({ ...item }));
+        coffees = activeTrack.coffees.map(item =&gt; ({ ...item, active: true, respawn: 0 }));
+        spills = activeTrack.spills.map(item =&gt; ({ ...item }));
+        robots = activeTrack.robots.map(item =&gt; ({ ...item, x: item.baseX, y: item.baseY }));
+        trackSelect.value = String(activeTrackIndex);
+        readBestTime();
+        player.x = activeTrack.start.x;
+        player.y = activeTrack.start.y;
+        player.angle = activeTrack.start.angle;
+        player.vx = 0;
+        player.vy = 0;
+        player.boost = 40;
+        lap = 1;
+        nextCheckpoint = 0;
+        insideCheckpoint = false;
+        elapsed = 0;
+        penalty = 0;
+        started = false;
+        finished = false;
+        particles.length = 0;
+        startBtn.textContent = &#x27;Inizia la gara&#x27;;
+        setMessage(`Gara ${activeTrackIndex + 1} di ${tracks.length} · ${activeTrack.intro}`, 999);
+        updateHud();
+        if (startImmediately) resetGame();
+      }
+
+      function resetGame() {
+        player.x = activeTrack.start.x;
+        player.y = activeTrack.start.y;
+        player.vx = 0;
+        player.vy = 0;
+        player.angle = activeTrack.start.angle;
+        player.boost = 40;
+        player.skid = 0;
+        player.hit = 0;
+        lap = 1;
+        nextCheckpoint = 0;
+        insideCheckpoint = false;
+        elapsed = 0;
+        penalty = 0;
+        finished = false;
+        particles.length = 0;
+        coffees.forEach(c =&gt; { c.active = true; c.respawn = 0; });
+        startTime = performance.now();
+        started = true;
+        startBtn.textContent = &#x27;Ricomincia&#x27;;
+        setMessage(`Via! ${activeTrack.name}: segui la pista luminosa.`, 3);
+        beep(540, 0.08, &#x27;square&#x27;, 0.025);
+        setTimeout(() =&gt; beep(720, 0.12, &#x27;square&#x27;, 0.03), 90);
+        updateHud();
+      }
+
+      function finishRace() {
+        finished = true;
+        player.vx *= 0.25;
+        player.vy *= 0.25;
+        const finalTime = elapsed + penalty;
+        let record = false;
+        if (!bestTime || finalTime &lt; bestTime) {
+          bestTime = finalTime;
+          record = true;
+          try { localStorage.setItem(`office-chair-race-best-${activeTrackIndex}`, String(bestTime)); } catch (_) {}
+        }
+        startBtn.textContent = activeTrackIndex &lt; tracks.length - 1 ? &#x27;Gara successiva&#x27; : &#x27;Rigioca la finale&#x27;;
+        const nextText = activeTrackIndex &lt; tracks.length - 1 ? ` Prossima: ${tracks[activeTrackIndex + 1].name}.` : &#x27; Campionato completato!&#x27;;
+        setMessage(record ? `Nuovo record: ${formatTime(finalTime)}!${nextText}` : `Traguardo in ${formatTime(finalTime)} · Record ${formatTime(bestTime)}.${nextText}`, 999);
+        beep(660, 0.12, &#x27;triangle&#x27;, 0.04);
+        setTimeout(() =&gt; beep(880, 0.18, &#x27;triangle&#x27;, 0.04), 130);
+        setTimeout(() =&gt; beep(1040, 0.28, &#x27;triangle&#x27;, 0.04), 290);
+      }
+
+      function beginOrAdvance() {
+        if (finished &amp;&amp; activeTrackIndex &lt; tracks.length - 1) {
+          loadTrack(activeTrackIndex + 1, true);
+        } else {
+          resetGame();
+        }
+      }
+
+      function updateHud() {
+        raceEl.textContent = `Gara ${activeTrackIndex + 1} / ${tracks.length}`;
+        lapEl.textContent = finished ? &#x27;Gara completata&#x27; : `Giro ${lap} / ${activeTrack.laps}`;
+        timeEl.textContent = `Tempo ${formatTime(elapsed + penalty)}`;
+        boostEl.textContent = `Turbo ${Math.round(player.boost)}%`;
+      }
+
+      function circleRectResolve(body, rect) {
+        const nearestX = Math.max(rect.x, Math.min(body.x, rect.x + rect.w));
+        const nearestY = Math.max(rect.y, Math.min(body.y, rect.y + rect.h));
+        let dx = body.x - nearestX;
+        let dy = body.y - nearestY;
+        const d2 = dx * dx + dy * dy;
+        if (d2 &gt;= body.r * body.r) return false;
+        let d = Math.sqrt(d2);
+        if (d &lt; 0.001) {
+          const left = Math.abs(body.x - rect.x);
+          const right = Math.abs(rect.x + rect.w - body.x);
+          const top = Math.abs(body.y - rect.y);
+          const bottom = Math.abs(rect.y + rect.h - body.y);
+          const m = Math.min(left, right, top, bottom);
+          if (m === left) { dx = -1; dy = 0; d = 1; }
+          else if (m === right) { dx = 1; dy = 0; d = 1; }
+          else if (m === top) { dx = 0; dy = -1; d = 1; }
+          else { dx = 0; dy = 1; d = 1; }
+        }
+        const nx = dx / d;
+        const ny = dy / d;
+        const overlap = body.r - d;
+        body.x += nx * overlap;
+        body.y += ny * overlap;
+        const dot = body.vx * nx + body.vy * ny;
+        if (dot &lt; 0) {
+          body.vx -= 1.55 * dot * nx;
+          body.vy -= 1.55 * dot * ny;
+          body.vx *= 0.62;
+          body.vy *= 0.62;
+        }
+        return true;
+      }
+
+      function collideRobot(robot) {
+        const dx = player.x - robot.x;
+        const dy = player.y - robot.y;
+        const min = player.r + robot.r;
+        const d2 = dx * dx + dy * dy;
+        if (d2 &gt;= min * min) return false;
+        const d = Math.sqrt(d2) || 1;
+        const nx = dx / d;
+        const ny = dy / d;
+        player.x = robot.x + nx * min;
+        player.y = robot.y + ny * min;
+        const speed = Math.hypot(player.vx, player.vy);
+        player.vx = nx * Math.max(90, speed * 0.75);
+        player.vy = ny * Math.max(90, speed * 0.75);
+        if (player.hit &lt;= 0) {
+          player.hit = 1.1;
+          penalty += 1.5;
+          burst(player.x, player.y, palette.destructive, 11);
+          setMessage(&#x27;Scontro col robot delle pulizie: +1,5 secondi.&#x27;, 2.2);
+          beep(120, 0.2, &#x27;sawtooth&#x27;, 0.035);
+        }
+        return true;
+      }
+
+      function burst(x, y, paint, count) {
+        const amount = reducedMotion ? Math.min(3, count) : count;
+        for (let i = 0; i &lt; amount; i++) {
+          const a = Math.random() * Math.PI * 2;
+          const speed = 35 + Math.random() * 110;
+          particles.push({ x, y, vx: Math.cos(a) * speed, vy: Math.sin(a) * speed, life: 0.65 + Math.random() * 0.35, max: 1, paint });
+        }
+      }
+
+      function update(dt, now) {
+        const timeSec = now / 1000;
+        robots.forEach(r =&gt; {
+          const offset = Math.sin(timeSec * r.speed + r.phase) * r.range;
+          r.x = r.baseX + (r.axis === &#x27;x&#x27; ? offset : 0);
+          r.y = r.baseY + (r.axis === &#x27;y&#x27; ? offset : 0);
+        });
+
+        particles.forEach(p =&gt; {
+          p.x += p.vx * dt;
+          p.y += p.vy * dt;
+          p.vx *= Math.pow(0.04, dt);
+          p.vy *= Math.pow(0.04, dt);
+          p.life -= dt;
+        });
+        for (let i = particles.length - 1; i &gt;= 0; i--) if (particles[i].life &lt;= 0) particles.splice(i, 1);
+
+        coffees.forEach(c =&gt; {
+          if (!c.active) {
+            c.respawn -= dt;
+            if (c.respawn &lt;= 0) c.active = true;
+          }
+        });
+
+        if (!started || finished) return;
+
+        elapsed = (now - startTime) / 1000;
+        if (messageTimer &gt; 0) {
+          messageTimer -= dt;
+          if (messageTimer &lt;= 0) statusEl.textContent = `Prossimo checkpoint: ${nextCheckpoint + 1} di ${checkpoints.length}.`;
+        }
+        if (player.hit &gt; 0) player.hit -= dt;
+        if (player.skid &gt; 0) player.skid -= dt;
+
+        const forwardX = Math.cos(player.angle);
+        const forwardY = Math.sin(player.angle);
+        let forwardSpeed = player.vx * forwardX + player.vy * forwardY;
+        const accelerating = keys.up;
+        const braking = keys.down;
+        const turbo = keys.boost &amp;&amp; player.boost &gt; 0 &amp;&amp; Math.abs(forwardSpeed) &gt; 25;
+        const accel = turbo ? 430 : 245;
+
+        if (accelerating) {
+          player.vx += forwardX * accel * dt;
+          player.vy += forwardY * accel * dt;
+        }
+        if (braking) {
+          player.vx -= forwardX * 175 * dt;
+          player.vy -= forwardY * 175 * dt;
+        }
+        if (turbo) {
+          player.boost = Math.max(0, player.boost - 31 * dt);
+          if (Math.random() &lt; 0.45) particles.push({ x: player.x - forwardX * 17, y: player.y - forwardY * 17, vx: -forwardX * 60 + (Math.random() - 0.5) * 30, vy: -forwardY * 60 + (Math.random() - 0.5) * 30, life: 0.35, max: 0.35, paint: palette.s1 });
+        } else {
+          player.boost = Math.min(100, player.boost + 1.4 * dt);
+        }
+
+        const speed = Math.hypot(player.vx, player.vy);
+        const steer = (keys.right ? 1 : 0) - (keys.left ? 1 : 0);
+        if (Math.abs(forwardSpeed) &gt; 6 &amp;&amp; steer) {
+          const direction = forwardSpeed &gt;= 0 ? 1 : -1;
+          const grip = player.skid &gt; 0 ? 0.42 : 1;
+          player.angle += steer * direction * (2.05 + Math.min(speed / 150, 1) * 1.05) * grip * dt;
+        }
+
+        const lateralX = -forwardY;
+        const lateralY = forwardX;
+        const lateralSpeed = player.vx * lateralX + player.vy * lateralY;
+        const lateralGrip = player.skid &gt; 0 ? 0.35 : 0.88;
+        player.vx -= lateralX * lateralSpeed * lateralGrip * Math.min(1, dt * 7.2);
+        player.vy -= lateralY * lateralSpeed * lateralGrip * Math.min(1, dt * 7.2);
+
+        const drag = Math.pow(braking ? 0.75 : 0.965, dt * 60);
+        player.vx *= drag;
+        player.vy *= drag;
+        const currentSpeed = Math.hypot(player.vx, player.vy);
+        const maxSpeed = turbo ? 330 : 245;
+        if (currentSpeed &gt; maxSpeed) {
+          player.vx *= maxSpeed / currentSpeed;
+          player.vy *= maxSpeed / currentSpeed;
+        }
+
+        player.x += player.vx * dt;
+        player.y += player.vy * dt;
+
+        const bounds = { left: 43 + player.r, right: 917 - player.r, top: 58 + player.r, bottom: 502 - player.r };
+        if (player.x &lt; bounds.left) { player.x = bounds.left; player.vx = Math.abs(player.vx) * 0.48; }
+        if (player.x &gt; bounds.right) { player.x = bounds.right; player.vx = -Math.abs(player.vx) * 0.48; }
+        if (player.y &lt; bounds.top) { player.y = bounds.top; player.vy = Math.abs(player.vy) * 0.48; }
+        if (player.y &gt; bounds.bottom) { player.y = bounds.bottom; player.vy = -Math.abs(player.vy) * 0.48; }
+
+        let hitFurniture = false;
+        obstacles.forEach(rect =&gt; { if (circleRectResolve(player, rect)) hitFurniture = true; });
+        if (hitFurniture &amp;&amp; player.hit &lt;= 0 &amp;&amp; speed &gt; 105) {
+          player.hit = 0.45;
+          burst(player.x, player.y, palette.border, 5);
+          beep(165, 0.08, &#x27;square&#x27;, 0.018);
+        }
+        robots.forEach(collideRobot);
+
+        spills.forEach(s =&gt; {
+          const dx = (player.x - s.x) / s.rx;
+          const dy = (player.y - s.y) / s.ry;
+          if (dx * dx + dy * dy &lt; 1) {
+            if (player.skid &lt;= 0.05 &amp;&amp; speed &gt; 45) {
+              player.skid = 1.05;
+              player.angle += (Math.random() &gt; 0.5 ? 1 : -1) * 0.28;
+              setMessage(&#x27;Caffè a terra: rotelle senza aderenza!&#x27;, 1.6);
+              beep(230, 0.12, &#x27;triangle&#x27;, 0.02);
+            }
+          }
+        });
+
+        coffees.forEach(c =&gt; {
+          if (!c.active) return;
+          const dx = player.x - c.x;
+          const dy = player.y - c.y;
+          if (dx * dx + dy * dy &lt; 30 * 30) {
+            c.active = false;
+            c.respawn = 8;
+            player.boost = Math.min(100, player.boost + 32);
+            burst(c.x, c.y, palette.s2, 12);
+            setMessage(&#x27;Espresso raccolto: turbo ricaricato!&#x27;, 1.8);
+            beep(760, 0.08, &#x27;sine&#x27;, 0.03);
+            setTimeout(() =&gt; beep(980, 0.12, &#x27;sine&#x27;, 0.025), 85);
+          }
+        });
+
+        const cp = checkpoints[nextCheckpoint];
+        const cdx = player.x - cp.x;
+        const cdy = player.y - cp.y;
+        const inZone = cdx * cdx + cdy * cdy &lt; cp.r * cp.r;
+        if (inZone &amp;&amp; !insideCheckpoint) {
+          insideCheckpoint = true;
+          if (nextCheckpoint &lt; checkpoints.length - 1) {
+            nextCheckpoint++;
+            setMessage(`Checkpoint ${nextCheckpoint} superato. Continua sulla pista!`, 1.7);
+            beep(620 + nextCheckpoint * 70, 0.1, &#x27;triangle&#x27;, 0.025);
+          } else {
+            nextCheckpoint = 0;
+            if (lap &gt;= activeTrack.laps) {
+              finishRace();
+            } else {
+              lap++;
+              player.boost = Math.min(100, player.boost + 18);
+              setMessage(`Giro ${lap}! Bonus turbo per il rettilineo.`, 2.1);
+              beep(720, 0.1, &#x27;triangle&#x27;, 0.03);
+              setTimeout(() =&gt; beep(900, 0.15, &#x27;triangle&#x27;, 0.03), 100);
+            }
+          }
+        }
+        if (!inZone) insideCheckpoint = false;
+        updateHud();
+      }
+
+      function roundedRect(x, y, w, h, r, fill, stroke) {
+        ctx.beginPath();
+        ctx.roundRect(x, y, w, h, r);
+        if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+        if (stroke) { ctx.strokeStyle = stroke; ctx.stroke(); }
+      }
+
+      function line(x1, y1, x2, y2, paint, width = 1) {
+        ctx.beginPath();
+        ctx.moveTo(x1, y1);
+        ctx.lineTo(x2, y2);
+        ctx.strokeStyle = paint;
+        ctx.lineWidth = width;
+        ctx.stroke();
+      }
+
+      function drawOffice() {
+        ctx.fillStyle = palette.background;
+        ctx.fillRect(0, 0, W, H);
+
+        ctx.save();
+        ctx.fillStyle = palette.foreground;
+        ctx.globalAlpha = 0.82;
+        ctx.font = &#x27;500 14px system-ui, sans-serif&#x27;;
+        ctx.textAlign = &#x27;center&#x27;;
+        ctx.fillText(`${activeTrackIndex + 1}. ${activeTrack.name}`, W / 2, 33);
+        ctx.restore();
+
+        ctx.save();
+        ctx.globalAlpha = activeTrack.theme === &#x27;night&#x27; ? 0.48 : 0.72;
+        ctx.fillStyle = palette.card;
+        ctx.fillRect(43, 58, 874, 444);
+        ctx.restore();
+
+        if (activeTrack.theme === &#x27;night&#x27;) {
+          ctx.save();
+          ctx.globalAlpha = 0.12;
+          ctx.fillStyle = palette.s3;
+          ctx.fillRect(43, 58, 874, 444);
+          ctx.globalAlpha = 0.2;
+          ctx.fillStyle = palette.accent;
+          [[150,115],[480,115],[810,115],[320,430],[650,430]].forEach(([x,y]) =&gt; {
+            ctx.beginPath();
+            ctx.arc(x, y, 42, 0, Math.PI * 2);
+            ctx.fill();
+          });
+          ctx.restore();
+        }
+
+        ctx.save();
+        ctx.globalAlpha = 0.15;
+        ctx.strokeStyle = palette.border;
+        ctx.lineWidth = 1;
+        for (let x = 58; x &lt; 917; x += 28) line(x, 58, x, 502, palette.border, 1);
+        for (let y = 66; y &lt; 502; y += 28) line(43, y, 917, y, palette.border, 1);
+        ctx.restore();
+
+        ctx.save();
+        ctx.globalAlpha = 0.17;
+        ctx.strokeStyle = palette.s1;
+        ctx.lineWidth = 24;
+        ctx.lineCap = &#x27;round&#x27;;
+        ctx.lineJoin = &#x27;round&#x27;;
+        ctx.beginPath();
+        activeTrack.route.forEach((point, index) =&gt; {
+          if (index === 0) ctx.moveTo(point[0], point[1]);
+          else ctx.lineTo(point[0], point[1]);
+        });
+        ctx.stroke();
+        ctx.restore();
+
+        ctx.save();
+        ctx.globalAlpha = 0.36;
+        ctx.fillStyle = palette.border;
+        const arrows = activeTrack.route.slice(0, -1).map((point, index) =&gt; {
+          const next = activeTrack.route[index + 1];
+          return [(point[0] + next[0]) / 2, (point[1] + next[1]) / 2, Math.atan2(next[1] - point[1], next[0] - point[0])];
+        });
+        arrows.forEach(([x, y, a]) =&gt; {
+          ctx.save();
+          ctx.translate(x, y);
+          ctx.rotate(a);
+          ctx.beginPath();
+          ctx.moveTo(12, 0);
+          ctx.lineTo(-8, -8);
+          ctx.lineTo(-3, 0);
+          ctx.lineTo(-8, 8);
+          ctx.closePath();
+          ctx.fill();
+          ctx.restore();
+        });
+        ctx.restore();
+
+        ctx.strokeStyle = palette.border;
+        ctx.lineWidth = 3;
+        ctx.strokeRect(43, 58, 874, 444);
+
+        for (let x = 82; x &lt;= 830; x += 94) {
+          roundedRect(x, 61, 64, 10, 3, palette.accent, null);
+          ctx.save();
+          ctx.globalAlpha = 0.35;
+          ctx.fillStyle = palette.accentFg;
+          ctx.fillRect(x + 7, 64, 50, 3);
+          ctx.restore();
+        }
+
+        drawFinishLine();
+        obstacles.forEach((item, index) =&gt; drawObstacle(item, index));
+        drawDecor();
+        spills.forEach(drawSpill);
+      }
+
+      function drawFinishLine() {
+        const start = activeTrack.start;
+        const cell = 10;
+        ctx.save();
+        ctx.translate(start.x, start.y);
+        ctx.rotate(start.angle);
+        for (let row = 0; row &lt; 7; row++) {
+          for (let col = 0; col &lt; 2; col++) {
+            ctx.fillStyle = (row + col) % 2 ? palette.foreground : palette.card;
+            ctx.fillRect(-10 + col * cell, -35 + row * cell, cell, cell);
+          }
+        }
+        ctx.globalAlpha = 0.8;
+        ctx.fillStyle = palette.foreground;
+        ctx.font = &#x27;500 11px system-ui, sans-serif&#x27;;
+        ctx.textAlign = &#x27;center&#x27;;
+        ctx.fillText(&#x27;VIA&#x27;, 0, -43);
+        ctx.restore();
+      }
+
+      function drawObstacle(item, index) {
+        const kind = item.kind || &#x27;desk&#x27;;
+        const base = kind === &#x27;archive&#x27; ? palette.muted : (kind === &#x27;box&#x27; ? palette.accent : palette.secondary);
+        roundedRect(item.x, item.y, item.w, item.h, Math.min(9, item.w / 8, item.h / 8), base, palette.border);
+        ctx.save();
+        ctx.globalAlpha = 0.58;
+
+        if (kind === &#x27;archive&#x27;) {
+          for (let y = item.y + 18; y &lt; item.y + item.h; y += 23) {
+            line(item.x + 7, y, item.x + item.w - 7, y, palette.border, 1);
+            ctx.fillStyle = palette.mutedFg;
+            ctx.fillRect(item.x + item.w / 2 - 5, y - 11, 10, 3);
+          }
+        } else if (kind === &#x27;box&#x27;) {
+          line(item.x + 8, item.y + 8, item.x + item.w - 8, item.y + item.h - 8, palette.border, 2);
+          line(item.x + item.w - 8, item.y + 8, item.x + 8, item.y + item.h - 8, palette.border, 2);
+          ctx.fillStyle = palette.foreground;
+          ctx.font = &#x27;500 10px system-ui, sans-serif&#x27;;
+          ctx.textAlign = &#x27;center&#x27;;
+          ctx.fillText(&#x27;FRAGILE&#x27;, item.x + item.w / 2, item.y + item.h / 2 + 3);
+        } else if (kind === &#x27;printer&#x27;) {
+          roundedRect(item.x + 10, item.y + 9, item.w - 20, Math.min(24, item.h - 18), 3, palette.mutedFg, null);
+          ctx.fillStyle = palette.card;
+          ctx.fillRect(item.x + item.w * .25, item.y + 5, item.w * .5, 8);
+          for (let x = item.x + 24; x &lt; item.x + item.w - 12; x += 52) {
+            ctx.fillStyle = index % 2 ? palette.s3 : palette.s4;
+            ctx.beginPath(); ctx.arc(x, item.y + item.h - 12, 4, 0, Math.PI * 2); ctx.fill();
+          }
+        } else if (kind === &#x27;table&#x27; || kind === &#x27;meeting&#x27;) {
+          line(item.x + item.w / 2, item.y + 8, item.x + item.w / 2, item.y + item.h - 8, palette.border, 2);
+          const seats = Math.max(2, Math.floor(item.w / 70));
+          ctx.fillStyle = palette.border;
+          for (let i = 1; i &lt;= seats; i++) {
+            const x = item.x + item.w * i / (seats + 1);
+            ctx.beginPath(); ctx.arc(x, item.y - 7, 7, 0, Math.PI * 2); ctx.fill();
+            ctx.beginPath(); ctx.arc(x, item.y + item.h + 7, 7, 0, Math.PI * 2); ctx.fill();
+          }
+        } else if (kind === &#x27;sofa&#x27;) {
+          roundedRect(item.x + 8, item.y + 8, item.w - 16, item.h - 16, 8, palette.muted, palette.border);
+          if (item.w &gt; item.h) line(item.x + item.w / 2, item.y + 10, item.x + item.w / 2, item.y + item.h - 10, palette.border, 2);
+          else line(item.x + 10, item.y + item.h / 2, item.x + item.w - 10, item.y + item.h / 2, palette.border, 2);
+        } else if (kind === &#x27;plant&#x27;) {
+          ctx.fillStyle = palette.s3;
+          ctx.beginPath(); ctx.arc(item.x + item.w / 2, item.y + item.h / 2, Math.min(item.w,item.h) * .32, 0, Math.PI * 2); ctx.fill();
+          for (let i = 0; i &lt; 6; i++) {
+            ctx.save();
+            ctx.translate(item.x + item.w / 2, item.y + item.h / 2);
+            ctx.rotate(i * Math.PI / 3);
+            ctx.beginPath(); ctx.ellipse(0, -item.h * .24, 7, item.h * .22, 0, 0, Math.PI * 2); ctx.fill();
+            ctx.restore();
+          }
+        } else {
+          line(item.x + item.w / 2, item.y + 8, item.x + item.w / 2, item.y + item.h - 8, palette.border, 2);
+          const monitorWidth = Math.min(42, Math.max(24, item.w * .28));
+          roundedRect(item.x + item.w / 2 - monitorWidth / 2, item.y + item.h / 2 - 10, monitorWidth, 20, 3, palette.mutedFg, null);
+          ctx.fillStyle = index % 2 ? palette.s4 : palette.s3;
+          ctx.fillRect(item.x + item.w / 2 - monitorWidth / 2 + 5, item.y + item.h / 2 - 5, monitorWidth - 10, 10);
+        }
+        ctx.restore();
+      }
+
+      function drawDesk(d, index) {
+        ctx.save();
+        ctx.globalAlpha = 0.95;
+        roundedRect(d.x, d.y, d.w, d.h, 8, palette.secondary, palette.border);
+        ctx.globalAlpha = 0.55;
+        line(d.x + d.w / 2, d.y + 8, d.x + d.w / 2, d.y + d.h - 8, palette.border, 2);
+        ctx.restore();
+
+        const seats = [d.x + 50, d.x + d.w - 50];
+        seats.forEach((sx, j) =&gt; {
+          const monitorY = index &lt; 2 ? d.y + 16 : d.y + d.h - 31;
+          roundedRect(sx - 20, monitorY, 40, 20, 3, palette.mutedFg, null);
+          ctx.save();
+          ctx.globalAlpha = 0.55;
+          ctx.fillStyle = palette.accent;
+          ctx.fillRect(sx - 15, monitorY + 4, 30, 10);
+          ctx.restore();
+          const chairY = index &lt; 2 ? d.y + d.h + 15 : d.y - 15;
+          ctx.fillStyle = palette.border;
+          ctx.beginPath();
+          ctx.arc(sx, chairY, 10, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        ctx.save();
+        ctx.globalAlpha = 0.75;
+        ctx.fillStyle = index % 2 ? palette.s4 : palette.s3;
+        ctx.beginPath();
+        ctx.arc(d.x + d.w / 2, d.y + d.h / 2, 8, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawCabinet(c, index) {
+        roundedRect(c.x, c.y, c.w, c.h, 5, palette.muted, palette.border);
+        ctx.save();
+        ctx.globalAlpha = 0.55;
+        for (let y = c.y + 22; y &lt; c.y + c.h; y += 25) {
+          line(c.x + 8, y, c.x + c.w - 8, y, palette.border, 1);
+          ctx.fillStyle = palette.mutedFg;
+          ctx.fillRect(c.x + c.w / 2 - 5, y - 14, 10, 3);
+        }
+        ctx.restore();
+        if (index === 1) {
+          ctx.save();
+          ctx.translate(c.x + c.w / 2, c.y - 17);
+          ctx.fillStyle = palette.s3;
+          ctx.beginPath();
+          ctx.arc(0, 0, 14, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.fillStyle = palette.card;
+          ctx.fillRect(-3, 10, 6, 12);
+          ctx.restore();
+        }
+      }
+
+      function drawDecor() {
+        roundedRect(61, 70, 74, 38, 5, palette.muted, palette.border);
+        ctx.save();
+        ctx.globalAlpha = 0.7;
+        ctx.fillStyle = palette.s1;
+        ctx.fillRect(68, 77, 60, 24);
+        ctx.restore();
+
+        roundedRect(832, 448, 66, 38, 6, palette.secondary, palette.border);
+        ctx.save();
+        ctx.globalAlpha = 0.65;
+        ctx.fillStyle = palette.mutedFg;
+        ctx.fillRect(842, 456, 46, 7);
+        ctx.fillRect(850, 467, 30, 11);
+        ctx.restore();
+
+        const plants = [[72, 475], [890, 86]];
+        plants.forEach(([x, y]) =&gt; {
+          ctx.fillStyle = palette.secondary;
+          ctx.beginPath();
+          ctx.moveTo(x - 10, y + 10);
+          ctx.lineTo(x + 10, y + 10);
+          ctx.lineTo(x + 7, y + 25);
+          ctx.lineTo(x - 7, y + 25);
+          ctx.closePath();
+          ctx.fill();
+          ctx.save();
+          ctx.globalAlpha = 0.8;
+          ctx.fillStyle = palette.s3;
+          for (let i = 0; i &lt; 5; i++) {
+            ctx.save();
+            ctx.rotate((i - 2) * 0.4);
+            ctx.beginPath();
+            ctx.ellipse(0, -8, 5, 15, 0, 0, Math.PI * 2);
+            ctx.fill();
+            ctx.restore();
+          }
+          ctx.restore();
+        });
+      }
+
+      function drawSpill(s) {
+        ctx.save();
+        ctx.translate(s.x, s.y);
+        ctx.rotate(s.a);
+        ctx.globalAlpha = 0.34;
+        ctx.fillStyle = palette.s5;
+        ctx.beginPath();
+        ctx.ellipse(0, 0, s.rx, s.ry, 0, 0, Math.PI * 2);
+        ctx.ellipse(-s.rx * 0.7, 2, 8, 5, 0, 0, Math.PI * 2);
+        ctx.ellipse(s.rx * 0.72, -3, 7, 4, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+      }
+
+      function drawCheckpoint(now) {
+        if (finished) return;
+        const cp = checkpoints[nextCheckpoint];
+        const pulse = reducedMotion ? 0.55 : 0.42 + Math.sin(now / 220) * 0.12;
+        ctx.save();
+        ctx.globalAlpha = pulse;
+        ctx.strokeStyle = palette.s1;
+        ctx.lineWidth = 4;
+        ctx.beginPath();
+        ctx.arc(cp.x, cp.y, 28, 0, Math.PI * 2);
+        ctx.stroke();
+        ctx.globalAlpha = 0.9;
+        ctx.fillStyle = palette.foreground;
+        ctx.font = &#x27;500 12px system-ui, sans-serif&#x27;;
+        ctx.textAlign = &#x27;center&#x27;;
+        ctx.fillText(nextCheckpoint === checkpoints.length - 1 ? &#x27;VIA&#x27; : String(nextCheckpoint + 1), cp.x, cp.y + 4);
+        ctx.restore();
+      }
+
+      function drawCoffee(c, now) {
+        if (!c.active) return;
+        const bob = reducedMotion ? 0 : Math.sin(now / 240 + c.x) * 3;
+        ctx.save();
+        ctx.translate(c.x, c.y + bob);
+        ctx.globalAlpha = 0.2;
+        ctx.fillStyle = palette.s2;
+        ctx.beginPath();
+        ctx.arc(0, 0, 19, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = palette.card;
+        ctx.strokeStyle = palette.s2;
+        ctx.lineWidth = 3;
+        ctx.beginPath();
+        ctx.roundRect(-9, -9, 16, 18, 3);
+        ctx.fill();
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(8, -1, 6, -Math.PI / 2, Math.PI / 2);
+        ctx.stroke();
+        ctx.globalAlpha = 0.65;
+        line(-5, -14, -2, -20, palette.s2, 2);
+        line(2, -14, 5, -20, palette.s2, 2);
+        ctx.restore();
+      }
+
+      function drawRobot(r, now) {
+        ctx.save();
+        ctx.translate(r.x, r.y);
+        ctx.rotate(Math.sin(now / 400 + r.phase) * 0.18);
+        ctx.globalAlpha = 0.18;
+        ctx.fillStyle = palette.destructive;
+        ctx.beginPath();
+        ctx.arc(0, 0, r.r + 6, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.globalAlpha = 1;
+        ctx.fillStyle = palette.muted;
+        ctx.strokeStyle = palette.border;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(0, 0, r.r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        ctx.fillStyle = palette.destructive;
+        ctx.beginPath();
+        ctx.arc(0, -4, 5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.fillStyle = palette.mutedFg;
+        ctx.fillRect(-9, 5, 18, 3);
+        ctx.restore();
+      }
+
+      function drawPlayer() {
+        const speed = Math.hypot(player.vx, player.vy);
+        ctx.save();
+        ctx.translate(player.x, player.y);
+        ctx.rotate(player.angle);
+
+        ctx.save();
+        ctx.globalAlpha = 0.18;
+        ctx.fillStyle = palette.foreground;
+        ctx.beginPath();
+        ctx.ellipse(-2, 5, 21, 15, 0, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.restore();
+
+        ctx.strokeStyle = palette.foreground;
+        ctx.lineWidth = 3;
+        line(-11, -13, -11, 14, palette.foreground, 3);
+        line(11, -13, 11, 14, palette.foreground, 3);
+        ctx.fillStyle = palette.foreground;
+        [-13, 13].forEach(x =&gt; {
+          ctx.beginPath();
+          ctx.arc(x, -12, 4, 0, Math.PI * 2);
+          ctx.arc(x, 14, 4, 0, Math.PI * 2);
+          ctx.fill();
+        });
+
+        roundedRect(-13, -12, 26, 28, 7, palette.primary, palette.foreground);
+        ctx.fillStyle = palette.primaryFg;
+        ctx.beginPath();
+        ctx.moveTo(1, -7);
+        ctx.lineTo(5, 5);
+        ctx.lineTo(0, 9);
+        ctx.lineTo(-4, 5);
+        ctx.closePath();
+        ctx.fill();
+
+        ctx.fillStyle = palette.s4;
+        ctx.strokeStyle = palette.foreground;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.arc(0, -13, 10, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+
+        ctx.fillStyle = palette.foreground;
+        ctx.beginPath();
+        ctx.arc(-4, -16, 1.5, 0, Math.PI * 2);
+        ctx.arc(4, -16, 1.5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = palette.foreground;
+        ctx.lineWidth = 1.4;
+        ctx.beginPath();
+        ctx.arc(0, -11, 4, 0.15, Math.PI - 0.15);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.arc(-4, -16, 4, Math.PI, 0);
+        ctx.arc(4, -16, 4, Math.PI, 0);
+        ctx.stroke();
+
+        if (speed &gt; 155) {
+          ctx.save();
+          ctx.globalAlpha = Math.min(0.55, (speed - 150) / 240);
+          line(-23, -7, -38, -7, palette.s1, 3);
+          line(-24, 2, -43, 2, palette.s1, 3);
+          line(-21, 11, -34, 11, palette.s1, 3);
+          ctx.restore();
+        }
+        ctx.restore();
+      }
+
+      function drawParticles() {
+        particles.forEach(p =&gt; {
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.life / p.max);
+          ctx.fillStyle = p.paint;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, 2.5, 0, Math.PI * 2);
+          ctx.fill();
+          ctx.restore();
+        });
+      }
+
+      function drawOverlay() {
+        if (started &amp;&amp; !finished) return;
+        ctx.save();
+        ctx.globalAlpha = 0.64;
+        ctx.fillStyle = palette.background;
+        ctx.fillRect(0, 0, W, H);
+        ctx.globalAlpha = 1;
+        ctx.textAlign = &#x27;center&#x27;;
+        ctx.fillStyle = palette.foreground;
+        ctx.font = &#x27;500 28px system-ui, sans-serif&#x27;;
+        ctx.fillText(finished ? &#x27;Gara completata!&#x27; : activeTrack.name, W / 2, H / 2 - 28);
+        ctx.font = &#x27;400 16px system-ui, sans-serif&#x27;;
+        ctx.fillStyle = palette.mutedFg;
+        if (finished) {
+          ctx.fillText(`Tempo finale ${formatTime(elapsed + penalty)} · Record ${formatTime(bestTime)}`, W / 2, H / 2 + 8);
+          ctx.fillText(activeTrackIndex &lt; tracks.length - 1 ? `Premi “Gara successiva” per la pista ${activeTrackIndex + 2}.` : &#x27;Campionato completato: premi il pulsante per la rivincita.&#x27;, W / 2, H / 2 + 37);
+        } else {
+          ctx.fillText(`${activeTrack.laps} ${activeTrack.laps === 1 ? &#x27;giro&#x27; : &#x27;giri&#x27;} · ${checkpoints.length} checkpoint · Gara ${activeTrackIndex + 1} di ${tracks.length}`, W / 2, H / 2 + 8);
+          ctx.fillText(&#x27;Premi “Inizia la gara” oppure Invio.&#x27;, W / 2, H / 2 + 37);
+        }
+        ctx.restore();
+      }
+
+      function draw(now) {
+        drawOffice();
+        drawCheckpoint(now);
+        coffees.forEach(c =&gt; drawCoffee(c, now));
+        robots.forEach(r =&gt; drawRobot(r, now));
+        drawParticles();
+        drawPlayer();
+        drawOverlay();
+      }
+
+      function frame(now) {
+        const dt = Math.min(0.033, Math.max(0, (now - lastFrame) / 1000));
+        lastFrame = now;
+        update(dt, now);
+        draw(now);
+        requestAnimationFrame(frame);
+      }
+
+      const keyMap = {
+        ArrowUp: &#x27;up&#x27;, ArrowDown: &#x27;down&#x27;, ArrowLeft: &#x27;left&#x27;, ArrowRight: &#x27;right&#x27;,
+        w: &#x27;up&#x27;, W: &#x27;up&#x27;, s: &#x27;down&#x27;, S: &#x27;down&#x27;, a: &#x27;left&#x27;, A: &#x27;left&#x27;, d: &#x27;right&#x27;, D: &#x27;right&#x27;,
+        &#x27; &#x27;: &#x27;boost&#x27;
+      };
+
+      window.addEventListener(&#x27;keydown&#x27;, event =&gt; {
+        if (event.key === &#x27;Enter&#x27; &amp;&amp; (!started || finished)) {
+          event.preventDefault();
+          beginOrAdvance();
+          return;
+        }
+        const action = keyMap[event.key];
+        if (!action) return;
+        event.preventDefault();
+        keys[action] = true;
+      }, { passive: false });
+
+      window.addEventListener(&#x27;keyup&#x27;, event =&gt; {
+        const action = keyMap[event.key];
+        if (!action) return;
+        event.preventDefault();
+        keys[action] = false;
+      }, { passive: false });
+
+      window.addEventListener(&#x27;blur&#x27;, () =&gt; {
+        Object.keys(keys).forEach(key =&gt; { keys[key] = false; });
+      });
+
+      root.querySelectorAll(&#x27;[data-key]&#x27;).forEach(button =&gt; {
+        const action = button.dataset.key;
+        const press = event =&gt; {
+          event.preventDefault();
+          keys[action] = true;
+          if (!started || finished) beginOrAdvance();
+          button.setAttribute(&#x27;aria-pressed&#x27;, &#x27;true&#x27;);
+        };
+        const release = event =&gt; {
+          event.preventDefault();
+          keys[action] = false;
+          button.setAttribute(&#x27;aria-pressed&#x27;, &#x27;false&#x27;);
+        };
+        button.addEventListener(&#x27;pointerdown&#x27;, press);
+        button.addEventListener(&#x27;pointerup&#x27;, release);
+        button.addEventListener(&#x27;pointercancel&#x27;, release);
+        button.addEventListener(&#x27;pointerleave&#x27;, release);
+      });
+
+      startBtn.addEventListener(&#x27;click&#x27;, beginOrAdvance);
+      trackSelect.addEventListener(&#x27;change&#x27;, () =&gt; loadTrack(trackSelect.value, false));
+      soundBtn.addEventListener(&#x27;click&#x27;, () =&gt; {
+        audioOn = !audioOn;
+        soundBtn.textContent = audioOn ? &#x27;Audio: sì&#x27; : &#x27;Audio: no&#x27;;
+        soundBtn.setAttribute(&#x27;aria-pressed&#x27;, String(!audioOn));
+        if (audioOn) beep(520, 0.08, &#x27;sine&#x27;, 0.02);
+      });
+
+      loadTrack(0, false);
+      requestAnimationFrame(frame);
+    })();
+  &lt;/script&gt;
+&lt;/div&gt;
+
+&lt;script src=&quot;https://unpkg.com/@floating-ui/core@1.7.3/dist/floating-ui.core.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script src=&quot;https://unpkg.com/@floating-ui/dom@1.7.4/dist/floating-ui.dom.umd.min.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  if (window.FloatingUIDOM == null) {
+    return;
+  }
+  const { autoUpdate, computePosition, flip, offset, shift, size } =
+    window.FloatingUIDOM;
+  const tooltipPlacements = new Set([&quot;top&quot;, &quot;right&quot;, &quot;bottom&quot;, &quot;left&quot;]);
+  const tooltipId = `codex-visualization-tooltip-${
+    window.crypto?.randomUUID?.() ?? Date.now().toString(36)
+  }`;
+  const tooltipGap = 5;
+  const hoverDelay = 700;
+  const skipDelay = 300;
+  let activeTrigger = null;
+  let pendingTrigger = null;
+  let tooltip = null;
+  let openTimeout = null;
+  let autoUpdateCleanup = null;
+  let positionRequest = 0;
+  let skipDelayUntil = 0;
+
+  const getTrigger = (target) =&gt;
+    target?.nodeType === Node.ELEMENT_NODE
+      ? target.closest(&quot;[data-tooltip]&quot;)
+      : null;
+  const containsTarget = (trigger, target) =&gt;
+    target?.nodeType != null &amp;&amp; trigger.contains(target);
+  const getContent = (trigger) =&gt;
+    trigger.getAttribute(&quot;data-tooltip&quot;)?.trim() ?? &quot;&quot;;
+  const getPlacement = (trigger) =&gt; {
+    const placement = trigger.getAttribute(&quot;data-tooltip-placement&quot;);
+    return tooltipPlacements.has(placement) ? placement : &quot;top&quot;;
+  };
+  const getTooltip = () =&gt; {
+    if (tooltip == null) {
+      tooltip = document.createElement(&quot;div&quot;);
+      tooltip.id = tooltipId;
+      tooltip.className = &quot;tooltip&quot;;
+      tooltip.setAttribute(&quot;role&quot;, &quot;tooltip&quot;);
+    }
+    return tooltip;
+  };
+  const setDescribedBy = (trigger, described) =&gt; {
+    const ids = new Set(
+      (trigger.getAttribute(&quot;aria-describedby&quot;) ?? &quot;&quot;)
+        .split(/\s+/)
+        .filter(Boolean),
+    );
+    if (described) {
+      ids.add(tooltipId);
+    } else {
+      ids.delete(tooltipId);
+    }
+    if (ids.size === 0) {
+      trigger.removeAttribute(&quot;aria-describedby&quot;);
+    } else {
+      trigger.setAttribute(&quot;aria-describedby&quot;, [...ids].join(&quot; &quot;));
+    }
+  };
+  const clearOpenTimeout = () =&gt; {
+    if (openTimeout != null) {
+      window.clearTimeout(openTimeout);
+      openTimeout = null;
+    }
+    pendingTrigger = null;
+  };
+  const closeTooltip = (activateSkipDelay = true) =&gt; {
+    clearOpenTimeout();
+    positionRequest += 1;
+    autoUpdateCleanup?.();
+    autoUpdateCleanup = null;
+    if (activeTrigger == null) {
+      return;
+    }
+    setDescribedBy(activeTrigger, false);
+    activeTrigger = null;
+    tooltip?.remove();
+    if (activateSkipDelay) {
+      skipDelayUntil = Date.now() + skipDelay;
+    }
+  };
+  const updatePosition = (trigger, floating) =&gt; {
+    const request = ++positionRequest;
+    void computePosition(trigger, floating, {
+      middleware: [
+        offset(tooltipGap),
+        flip({ padding: tooltipGap }),
+        shift({ padding: tooltipGap }),
+        size({
+          padding: tooltipGap,
+          apply({ availableHeight, availableWidth, elements }) {
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-width&quot;,
+              `${Math.max(0, availableWidth)}px`,
+            );
+            elements.floating.style.setProperty(
+              &quot;--tooltip-available-height&quot;,
+              `${Math.max(0, availableHeight)}px`,
+            );
+          },
+        }),
+      ],
+      placement: getPlacement(trigger),
+      strategy: &quot;fixed&quot;,
+    })
+      .then(({ x, y }) =&gt; {
+        if (activeTrigger !== trigger || request !== positionRequest) {
+          return;
+        }
+        const scale = window.devicePixelRatio || 1;
+        floating.style.transform = `translate(${Math.round(x * scale) / scale}px, ${Math.round(y * scale) / scale}px)`;
+        floating.style.visibility = &quot;visible&quot;;
+      })
+      .catch(() =&gt; {
+        if (activeTrigger === trigger &amp;&amp; request === positionRequest) {
+          closeTooltip(false);
+        }
+      });
+  };
+  const openTooltip = (trigger) =&gt; {
+    const content = getContent(trigger);
+    if (!trigger.isConnected || content.length === 0) {
+      return;
+    }
+    clearOpenTimeout();
+    if (activeTrigger === trigger) {
+      return;
+    }
+    closeTooltip();
+    const floating = getTooltip();
+    floating.textContent = content;
+    floating.style.visibility = &quot;hidden&quot;;
+    floating.style.transform = &quot;translate(0, 0)&quot;;
+    document.body.appendChild(floating);
+    activeTrigger = trigger;
+    setDescribedBy(trigger, true);
+    autoUpdateCleanup = autoUpdate(trigger, floating, () =&gt; {
+      updatePosition(trigger, floating);
+    });
+  };
+  const requestOpen = (trigger, immediate = false) =&gt; {
+    if (
+      getContent(trigger).length === 0 ||
+      activeTrigger === trigger ||
+      pendingTrigger === trigger
+    ) {
+      return;
+    }
+    clearOpenTimeout();
+    pendingTrigger = trigger;
+    const delay =
+      immediate || activeTrigger != null || Date.now() &lt; skipDelayUntil
+        ? 0
+        : hoverDelay;
+    if (delay === 0) {
+      openTooltip(trigger);
+      return;
+    }
+    openTimeout = window.setTimeout(() =&gt; {
+      openTimeout = null;
+      pendingTrigger = null;
+      openTooltip(trigger);
+    }, delay);
+  };
+  const handlePointerOpen = (event) =&gt; {
+    if (event.pointerType === &quot;touch&quot;) {
+      return;
+    }
+    const trigger = getTrigger(event.target);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    requestOpen(trigger);
+  };
+  const handleLeave = (event) =&gt; {
+    const trigger = getTrigger(event.target);
+    if (trigger == null || containsTarget(trigger, event.relatedTarget)) {
+      return;
+    }
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const handleFocusIn = (event) =&gt; {
+    const trigger = getTrigger(event.target);
+    if (trigger?.matches(&quot;:focus-visible&quot;)) {
+      requestOpen(trigger, true);
+    }
+  };
+  const handleKeyDown = (event) =&gt; {
+    if (event.key === &quot;Escape&quot;) {
+      closeTooltip();
+    }
+  };
+  const handleContextMenu = (event) =&gt; {
+    const trigger = getTrigger(event.target);
+    if (activeTrigger === trigger || pendingTrigger === trigger) {
+      closeTooltip();
+    }
+  };
+  const destroy = () =&gt; {
+    closeTooltip(false);
+    document.removeEventListener(&quot;pointerover&quot;, handlePointerOpen);
+    document.removeEventListener(&quot;pointerout&quot;, handleLeave);
+    document.removeEventListener(&quot;focusin&quot;, handleFocusIn);
+    document.removeEventListener(&quot;focusout&quot;, handleLeave);
+    document.removeEventListener(&quot;keydown&quot;, handleKeyDown);
+    document.removeEventListener(&quot;contextmenu&quot;, handleContextMenu);
+    tooltip = null;
+  };
+
+  document.addEventListener(&quot;pointerover&quot;, handlePointerOpen);
+  document.addEventListener(&quot;pointerout&quot;, handleLeave);
+  document.addEventListener(&quot;focusin&quot;, handleFocusIn);
+  document.addEventListener(&quot;focusout&quot;, handleLeave);
+  document.addEventListener(&quot;keydown&quot;, handleKeyDown);
+  document.addEventListener(&quot;contextmenu&quot;, handleContextMenu);
+  window.addEventListener(&quot;pagehide&quot;, destroy, { once: true });
+})();
+&lt;/script&gt;
+&lt;script id=&quot;codex-visualization-lucide&quot; async src=&quot;https://unpkg.com/lucide@1.17.0/dist/umd/lucide.js&quot;&gt;&lt;/script&gt;
+&lt;script&gt;
+(() =&gt; {
+  const initialize = () =&gt; {
+    globalThis.lucide?.createIcons({ attrs: { width: 16, height: 16 } });
+  };
+  if (globalThis.lucide != null) {
+    initialize();
+    return;
+  }
+  document
+    .getElementById(&quot;codex-visualization-lucide&quot;)
+    ?.addEventListener(&quot;load&quot;, initialize, { once: true });
+})();
+&lt;/script&gt;
+
+&lt;/body&gt;
+&lt;/html&gt;
+"></iframe>
+</body>
+</html>
